@@ -1,0 +1,32 @@
+# E-commerce Funnel & Marketing Performance Analytics
+
+## Overview
+This repository contains business analytics projects focused on solving real-world challenges faced by large-scale e-commerce platforms such as noon. The projects emphasize conversion optimization, marketing efficiency, and data-driven decision-making.
+
+## Projects Included
+1. Sales Funnel & Conversion Rate Analysis
+2. Marketing Campaign Performance & ROI Analysis
+
+## Business Problems Addressed
+- Where do customers drop off in the purchase journey?
+- How can conversion improve without increasing traffic?
+- Which marketing channels generate the highest return on investment?
+- How should budgets be reallocated for maximum efficiency?
+
+## Key Skills Demonstrated
+- Funnel analysis and KPI tracking
+- Marketing performance measurement
+- ROI and cost-efficiency analysis
+- Business insight communication
+- Python, SQL, and Excel analytics
+
+## Impact
+These projects demonstrate how data analytics can directly support product optimization, customer acquisition efficiency, and revenue growth in an e-commerce environment.
+
+## Tools Used
+- Python (pandas)
+- SQL
+- Excel
+
+## Relevance to Product & Business Analytics
+The analyses align with day-to-day responsibilities of Product Analysts and Business Analysts, including performance tracking, experimentation support, and insight-driven recommendations.
